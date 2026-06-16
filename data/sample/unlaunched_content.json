@@ -1,0 +1,50 @@
+[
+  {
+    "title_id": "T9001",
+    "title_name": "Midnight Signal",
+    "content_type": "series",
+    "primary_genre": "thriller",
+    "region_id": "US",
+    "market_tier": "tier_1",
+    "planned_launch_date": "2026-10-03",
+    "budget_usd": 82000000,
+    "marketing_commitment_usd": 18000000,
+    "genre_popularity_index": 0.82,
+    "talent_popularity_index": 0.74,
+    "similar_title_engagement_score": 0.79,
+    "localization_readiness_score": 0.93,
+    "seasonality_index": 0.88
+  },
+  {
+    "title_id": "T9002",
+    "title_name": "Small Plate Stories",
+    "content_type": "docuseries",
+    "primary_genre": "food",
+    "region_id": "GB",
+    "market_tier": "tier_1",
+    "planned_launch_date": "2026-08-14",
+    "budget_usd": 18000000,
+    "marketing_commitment_usd": 3500000,
+    "genre_popularity_index": 0.58,
+    "talent_popularity_index": 0.44,
+    "similar_title_engagement_score": 0.61,
+    "localization_readiness_score": 0.89,
+    "seasonality_index": 0.67
+  },
+  {
+    "title_id": "T9003",
+    "title_name": "Neon Province",
+    "content_type": "film",
+    "primary_genre": "sci_fi",
+    "region_id": "JP",
+    "market_tier": "tier_2",
+    "planned_launch_date": "2026-12-19",
+    "budget_usd": 46000000,
+    "marketing_commitment_usd": 9000000,
+    "genre_popularity_index": 0.76,
+    "talent_popularity_index": 0.68,
+    "similar_title_engagement_score": 0.72,
+    "localization_readiness_score": 0.81,
+    "seasonality_index": 0.91
+  }
+]

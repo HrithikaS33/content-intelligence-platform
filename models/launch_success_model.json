@@ -1,0 +1,54 @@
+{
+  "model_type": "logistic_regression",
+  "model_version": "launch_success_logreg_v1",
+  "feature_columns": [
+    "genre_popularity_index",
+    "talent_popularity_index",
+    "similar_title_engagement_score",
+    "localization_readiness_score",
+    "seasonality_index",
+    "marketing_to_budget_ratio"
+  ],
+  "label_column": "successful_launch",
+  "threshold": 0.55,
+  "intercept": 0.25812072,
+  "coefficients": {
+    "genre_popularity_index": 0.27131524,
+    "talent_popularity_index": 0.28589429,
+    "similar_title_engagement_score": 0.2943537,
+    "localization_readiness_score": 0.18900118,
+    "seasonality_index": 0.16558342,
+    "marketing_to_budget_ratio": 0.19584429
+  },
+  "scaler": {
+    "mean": {
+      "genre_popularity_index": 0.6117845,
+      "talent_popularity_index": 0.5077725,
+      "similar_title_engagement_score": 0.62006225,
+      "localization_readiness_score": 0.72715975,
+      "seasonality_index": 0.52171425,
+      "marketing_to_budget_ratio": 0.18949159
+    },
+    "std": {
+      "genre_popularity_index": 0.19179307,
+      "talent_popularity_index": 0.20138832,
+      "similar_title_engagement_score": 0.19957002,
+      "localization_readiness_score": 0.15377053,
+      "seasonality_index": 0.2089425,
+      "marketing_to_budget_ratio": 0.08874082
+    }
+  },
+  "metrics": {
+    "rows": 100,
+    "accuracy": 0.7,
+    "precision": 0.7193,
+    "recall": 0.7455,
+    "roc_auc": 0.7293,
+    "true_positive": 41,
+    "true_negative": 29,
+    "false_positive": 16,
+    "false_negative": 14
+  },
+  "training_rows": 400,
+  "test_rows": 100
+}

@@ -1,0 +1,54 @@
+{
+  "metrics": [
+    {
+      "metric_id": "engagement_score",
+      "display_name": "Engagement Score",
+      "stakeholder_domain": "content_strategy",
+      "grain": ["title_id", "region_id", "date_id"],
+      "formula": "0.35 * normalized_hours_viewed + 0.30 * completion_rate + 0.20 * rewatch_rate + 0.15 * normalized_unique_members",
+      "source_tables": ["fact_viewing_session", "dim_title", "dim_region"],
+      "owner": "content-data-platform",
+      "certified": true
+    },
+    {
+      "metric_id": "completion_rate",
+      "display_name": "Completion Rate",
+      "stakeholder_domain": "content_strategy",
+      "grain": ["title_id", "region_id", "date_id"],
+      "formula": "completed_sessions / started_sessions",
+      "source_tables": ["fact_viewing_session"],
+      "owner": "content-data-platform",
+      "certified": true
+    },
+    {
+      "metric_id": "cost_per_engaged_hour",
+      "display_name": "Cost Per Engaged Hour",
+      "stakeholder_domain": "finance",
+      "grain": ["title_id"],
+      "formula": "(content_cost_usd + marketing_spend_usd) / hours_viewed",
+      "source_tables": ["fact_title_cost", "fact_marketing_spend", "fact_viewing_session"],
+      "owner": "content-finance-analytics",
+      "certified": true
+    },
+    {
+      "metric_id": "content_roi",
+      "display_name": "Content ROI",
+      "stakeholder_domain": "finance",
+      "grain": ["title_id"],
+      "formula": "(attributed_subscription_revenue_usd - content_cost_usd - marketing_spend_usd) / (content_cost_usd + marketing_spend_usd)",
+      "source_tables": ["fact_title_cost", "fact_marketing_spend", "fact_subscriber_daily"],
+      "owner": "content-finance-analytics",
+      "certified": true
+    },
+    {
+      "metric_id": "launch_success_probability",
+      "display_name": "Launch Success Probability",
+      "stakeholder_domain": "data_science",
+      "grain": ["title_id", "region_id", "planned_launch_date"],
+      "formula": "model_score(features from launch metadata, similar-title engagement, marketing, talent, genre, localization, and seasonality)",
+      "source_tables": ["fact_launch_prediction_input", "mart_launch_success_features"],
+      "owner": "content-ml-platform",
+      "certified": false
+    }
+  ]
+}

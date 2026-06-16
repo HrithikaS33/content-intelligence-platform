@@ -1,0 +1,6 @@
+cost_id,title_id,cost_type,cost_amount_usd,source_system
+C-T1001,T1001,production,59232631.69,content_finance
+C-T1002,T1002,production,50296196.6,content_finance
+C-T1003,T1003,licensing,3349424.87,content_finance
+C-T1004,T1004,production,14831395.15,content_finance
+C-T1005,T1005,licensing,43374128.71,content_finance
